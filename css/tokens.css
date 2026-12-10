@@ -1,0 +1,76 @@
+/* ============ DESIGN TOKENS — "Midnight Grimoire" ============ */
+:root {
+  /* palette */
+  --void: #060716;
+  --midnight: #0b0e2a;
+  --deep: #151240;
+  --violet: #2a1d6b;
+  --purple: #9b7dff;
+  --purple-2: #7a5cf0;
+  --pink: #ffa9d6;
+  --ice: #a9e6ff;
+  --moon: #f5f2ff;
+  --gold: #f4cd85;
+
+  /* semantic (dark = default) */
+  --bg: var(--void);
+  --bg-2: var(--midnight);
+  --surface: rgba(255,255,255,.045);
+  --surface-2: rgba(255,255,255,.08);
+  --line: rgba(197,186,255,.16);
+  --line-strong: rgba(197,186,255,.32);
+  --ink: var(--moon);
+  --ink-2: rgba(245,242,255,.72);
+  --ink-3: rgba(245,242,255,.5);
+  --accent: var(--purple);
+  --accent-ink: #120b33;
+  --glow: rgba(155,125,255,.45);
+  --shadow: 0 30px 80px -30px rgba(0,0,0,.8);
+
+  /* type */
+  --f-display: "Instrument Serif", "Reem Kufi", "Times New Roman", serif;
+  --f-body: "Inter", "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-ar: "IBM Plex Sans Arabic", "Tajawal", system-ui, sans-serif;
+  --f-ar-display: "Reem Kufi", "IBM Plex Sans Arabic", serif;
+  --f-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* scale (fluid) */
+  --t-xs: .75rem;
+  --t-sm: .875rem;
+  --t-md: 1rem;
+  --t-lg: clamp(1.1rem, 1rem + .5vw, 1.35rem);
+  --t-xl: clamp(1.5rem, 1.1rem + 1.6vw, 2.2rem);
+  --t-2xl: clamp(2rem, 1.2rem + 3.4vw, 3.8rem);
+  --t-3xl: clamp(2.6rem, 1rem + 6vw, 6.4rem);
+  --t-hero: clamp(2.6rem, .8rem + 6.6vw, 7.4rem);
+
+  /* spacing (8pt) */
+  --s1: .25rem; --s2: .5rem; --s3: .75rem; --s4: 1rem; --s5: 1.5rem;
+  --s6: 2rem; --s7: 3rem; --s8: 4rem; --s9: 6rem; --s10: 9rem;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --maxw: 1480px;
+
+  /* radii + motion */
+  --r1: 10px; --r2: 16px; --r3: 24px; --r4: 36px;
+  --ease: cubic-bezier(.2,.7,.1,1);
+  --ease-io: cubic-bezier(.65,0,.15,1);
+  --dur: .7s;
+}
+
+:root[data-theme="day"] {
+  --bg: #f3f0fb;
+  --bg-2: #eae5f8;
+  --surface: rgba(30,20,90,.04);
+  --surface-2: rgba(30,20,90,.08);
+  --line: rgba(60,40,140,.16);
+  --line-strong: rgba(60,40,140,.34);
+  --ink: #14113a;
+  --ink-2: rgba(20,17,58,.74);
+  --ink-3: rgba(20,17,58,.52);
+  --accent: #6a46e8;
+  --accent-ink: #fff;
+  --glow: rgba(106,70,232,.3);
+  --shadow: 0 30px 70px -30px rgba(40,20,120,.35);
+}
+
+@media (min-width: 1900px) { :root { --maxw: 1720px; --gutter: 5rem; } }
